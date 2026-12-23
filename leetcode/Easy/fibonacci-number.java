@@ -1,10 +1,11 @@
 // Problem: Fibonacci Number
 // Platform: leetcode
+// Contest: Easy
 // Rating/Difficulty: Easy
-// Language: java
+// Language: Java
 // Verdict: Accepted
-// URL: https://leetcode.com/problems/fibonacci-number/
-// Solved on: 2026-12-23T04:16:50.090Z
+// URL: https://leetcode.com/problems/fibonacci-number/submissions/2222999141/
+// Solved on: 2026-12-23T04:17:01.339Z
 
 class Solution {
     public int fib(int n) {
