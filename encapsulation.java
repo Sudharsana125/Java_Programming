@@ -1,6 +1,6 @@
 class bank {
-    String accname;
-    int accbal;
+    private String accname;
+    private int accbal;
     public void setName(String name){
         this.accname = name;
     }

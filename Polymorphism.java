@@ -12,7 +12,7 @@ public class Polymorphism {
         Polymorphism cl = new Polymorphism();
        
         cl.add(7,8,2.5f);
-        cl.add(9.5f, 2.8f);
+        cl.add(9.5f, 2.8f); 
         cl.add(2,5);
     }
 
