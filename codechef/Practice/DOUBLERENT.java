@@ -3,7 +3,7 @@
 // Language: Java​
 // Verdict: Accepted
 // URL: https://www.codechef.com/practice/course/basic-programming-concepts/DIFF500/problems/DOUBLERENT
-// Solved on: 2027-01-01T13:47:42.913Z
+// Solved on: 2027-01-01T13:47:52.399Z
 
 import java.util.*;
 import java.lang.*;
